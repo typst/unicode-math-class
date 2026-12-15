@@ -1,7 +1,7 @@
 import urllib.request
 import os
 
-URL = "https://www.unicode.org/Public/math/revision-15/MathClass-15.txt"
+URL = "https://www.unicode.org/Public/math/17.0.0/MathClass.txt"
 INPUT = "MathClass.txt"
 OUTPUT = "src/classes.rs"
 CLASSES = {
